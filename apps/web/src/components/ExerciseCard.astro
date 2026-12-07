@@ -1,0 +1,78 @@
+---
+import DoneToggle from './DoneToggle.tsx';
+
+interface Props {
+  /** ID del ejercicio, igual a su ruta: `01-js/03-funciones/ej-1`. */
+  id: string;
+  title: string;
+  /** Dificultad de 1 a 5. */
+  level: 1 | 2 | 3 | 4 | 5;
+  /** Ruta de la carpeta del ejercicio. */
+  path: string;
+  /** Comando para ejecutar sus pruebas. */
+  command: string;
+  /** Pistas desplegables, de la más leve a la más concreta. */
+  hints?: string[];
+}
+
+/**
+ * Tarjeta de un ejercicio.
+ *
+ * El enunciado y la solución llegan como slots de Markdown, así el contenido se
+ * escribe en el tema y este componente solo se ocupa del marco, la ruta, el
+ * comando y las pistas. La casilla "Completado" es una isla de React aparte.
+ */
+const { id, title, level, path, command, hints = [] } = Astro.props;
+const hasSolution = Astro.slots.has('solution');
+---
+
+<article class="curso-exercise">
+  <header class="curso-exercise__header">
+    <div>
+      <p class="curso-exercise__eyebrow">
+        Ejercicio <span aria-hidden="true">·</span> Nivel {level} de 5
+      </p>
+      <h3>{title}</h3>
+    </div>
+    <DoneToggle client:visible id={id} />
+  </header>
+
+  <div class="curso-exercise__statement">
+    <slot name="statement" />
+  </div>
+
+  <dl class="curso-exercise__meta">
+    <div>
+      <dt>Carpeta</dt>
+      <dd><code>{path}</code></dd>
+    </div>
+    <div>
+      <dt>Probar</dt>
+      <dd><code>{command}</code></dd>
+    </div>
+  </dl>
+
+  {
+    hints.length > 0 && (
+      <div class="curso-exercise__hints">
+        {hints.map((hint, index) => (
+          <details>
+            <summary>{hints.length === 1 ? 'Pista' : `Pista ${index + 1}`}</summary>
+            <p>{hint}</p>
+          </details>
+        ))}
+      </div>
+    )
+  }
+
+  {
+    hasSolution && (
+      <details class="curso-solution">
+        <summary>Ver solución explicada</summary>
+        <div class="curso-solution__body">
+          <slot name="solution" />
+        </div>
+      </details>
+    )
+  }
+</article>

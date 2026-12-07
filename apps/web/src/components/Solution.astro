@@ -1,0 +1,19 @@
+---
+interface Props {
+  /** Texto del desplegable. */
+  title?: string;
+}
+
+/**
+ * Desplegable para mostrar una solución o un detalle que conviene ocultar al
+ * principio. Usa `<details>` nativo: no necesita JavaScript y es accesible.
+ */
+const { title = 'Ver solución explicada' } = Astro.props;
+---
+
+<details class="curso-solution">
+  <summary>{title}</summary>
+  <div class="curso-solution__body">
+    <slot />
+  </div>
+</details>
