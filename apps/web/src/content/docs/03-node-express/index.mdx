@@ -1,0 +1,35 @@
+---
+title: Módulo 03 · Node.js + Express
+description: "Del archivo suelto al servidor que responde pedidos: rutas, middlewares, errores, validación y autenticación."
+sidebar:
+  label: Introducción
+---
+
+Node.js permite ejecutar JavaScript fuera del navegador. Express es la biblioteca que convierte ese JavaScript en un servidor HTTP: alguien pide `GET /turnos`, tu código busca los turnos y devuelve una respuesta.
+
+La mayor parte del código de backend que genera una IA sigue el mismo esqueleto: `app.get`, un `req`, un `res`, un `next`. Cuando entendés ese esqueleto, revisar el resto es leer qué hace cada controlador y en qué orden pasan los middlewares.
+
+## Qué vas a poder hacer al terminar
+
+- Explicar qué pasa desde que entra un pedido HTTP hasta que sale la respuesta.
+- Distinguir `req.params`, `req.query` y `req.body`, y saber cuál corresponde a cada ruta.
+- Leer una cadena de middlewares y detectar en qué punto se corta el pedido.
+- Devolver el código HTTP correcto y entender por qué `200` con un error adentro es un problema.
+- Reconocer decisiones de seguridad básicas: qué se hashea, qué se firma y qué nunca se guarda en texto plano.
+
+## Temas
+
+| Tema | Qué cubre | Estado |
+| --- | --- | --- |
+| `01-que-es-node-y-npm` | Runtime, módulos, `npm install`, scripts | En preparación |
+| `02-modulos-package-json` | `package.json`, dependencias, `type: module` | En preparación |
+| `03-archivos-y-variables-de-entorno` | `fs/promises`, `.env`, configuración | En preparación |
+| `04-primer-servidor-express-y-rutas` | `app`, `listen`, `GET`/`POST`, `res.json` | En preparación |
+| `05-params-query-body` | Rutas con parámetros, filtros, cuerpo JSON | En preparación |
+| `06-middlewares` | Orden de ejecución, `next`, middlewares propios | En preparación |
+| `07-estructura-de-proyecto` | Rutas, controladores, servicios, separación de responsabilidades | En preparación |
+| `08-errores-y-codigos-http` | `try`/`catch`, middleware de errores, `400`/`404`/`500` | En preparación |
+| `09-base-de-datos-basico` | SQLite, consultas, datos que sobreviven al reinicio | En preparación |
+| `10-autenticacion-hash-y-jwt` | Hash de contraseñas, tokens, sesiones | En preparación |
+| `11-validacion-y-seguridad-basica` | Validar entrada, CORS, límites, errores que no filtran datos | En preparación |
+| `12-express-con-typescript` | Tipar `req`/`res`, controladores y servicios | En preparación |

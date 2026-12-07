@@ -1,0 +1,30 @@
+---
+title: Módulo 02 · TypeScript
+description: Qué agrega TypeScript a JavaScript, cómo leer un error de tipos y cómo tipar datos sin pelear con el compilador.
+sidebar:
+  label: Introducción
+---
+
+TypeScript no es un lenguaje distinto: es JavaScript con un sistema de tipos encima. Los tipos existen mientras escribís el código; al compilar desaparecen y queda JavaScript común. Su valor está en lo que te avisa antes de ejecutar: que esa propiedad puede no existir, que ese valor puede ser `undefined`, que esa función recibe un número y le estás pasando un texto.
+
+La IA escribe TypeScript muy seguido y lo usa de forma despareja: a veces llena todo de `any` para que compile, a veces define cinco interfaces que nadie usa. Saber leer los tipos te permite decidir si la firma es una promesa real o una manera de callar al compilador.
+
+## Qué vas a poder hacer al terminar
+
+- Leer un mensaje de error de TypeScript y ubicar la línea y el tipo que lo provocan.
+- Decidir entre `interface` y `type` con un criterio, no por costumbre.
+- Entender qué es un *narrowing* y por qué `if (valor)` cambia el tipo dentro del bloque.
+- Tipar la respuesta de una API sin inventar campos que el servidor no manda.
+- Reconocer cuándo un `any` esconde un bug y cómo reemplazarlo.
+
+## Temas
+
+| Tema | Qué cubre | Estado |
+| --- | --- | --- |
+| `01-por-que-ts-y-leer-errores` | Qué compila, qué no, cómo se lee un error de tipos | En preparación |
+| `02-tipos-basicos-interface-type` | `string`, `number`, `boolean`, arrays, `interface`, `type` | En preparación |
+| `03-uniones-literales-narrowing` | Uniones, literales, `typeof`, `in`, *type guards* | En preparación |
+| `04-funciones-y-objetos-tipados` | Firmas, parámetros opcionales, objetos anidados | En preparación |
+| `05-genericos` | `<T>`, restricciones, funciones y componentes genéricos | En preparación |
+| `06-utility-types` | `Partial`, `Pick`, `Omit`, `Record`, `ReturnType` | En preparación |
+| `07-tipar-respuestas-de-api` | Tipos que reflejan datos reales, validación y `unknown` | En preparación |

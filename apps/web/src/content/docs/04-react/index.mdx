@@ -1,0 +1,35 @@
+---
+title: Módulo 04 · React
+description: "Componentes, props, estado y hooks: cómo React decide qué dibujar y cuándo volver a dibujarlo."
+sidebar:
+  label: Introducción
+---
+
+React no dibuja una página: describe un estado y deja que la biblioteca decida qué cambia en pantalla. Esa diferencia —describir en vez de manipular— es la que más confunde al principio y la que más aparece en código generado por IA.
+
+Casi todos los bugs de React que vas a revisar caen en tres familias: un dato que no se pasa como prop, un estado que se modifica en lugar de reemplazarse, y un `useEffect` que se ejecuta más veces de las que debería.
+
+## Qué vas a poder hacer al terminar
+
+- Leer un componente y separar qué es *entrada* (props), qué es *estado* y qué se *deriva* de ellos.
+- Detectar un estado que se actualiza mal y explicar por qué la pantalla no cambió.
+- Distinguir cuándo hace falta un `useEffect` y cuándo el cálculo se puede hacer en el render.
+- Seguir el flujo de datos de una API: pedido, estado de carga, error y renderizado.
+- Reconocer un hook personalizado y qué problema resuelve.
+
+## Temas
+
+| Tema | Qué cubre | Estado |
+| --- | --- | --- |
+| `01-componentes-y-jsx` | Componentes, JSX, renderizado, composición | En preparación |
+| `02-props` | Props, valores por defecto, `children` | En preparación |
+| `03-estado-usestate` | `useState`, actualizaciones inmutables, render | En preparación |
+| `04-eventos-y-formularios` | Eventos, inputs controlados, envío | En preparación |
+| `05-listas-y-renderizado-condicional` | `map`, `key`, condiciones en JSX | En preparación |
+| `06-useeffect` | Efectos, dependencias, limpieza | En preparación |
+| `07-otros-hooks` | `useRef`, `useMemo`, `useCallback`, `useContext` | En preparación |
+| `08-hooks-personalizados` | Extraer lógica reutilizable | En preparación |
+| `09-datos-de-api-carga-y-error` | `fetch`, estados de carga y error, cancelación | En preparación |
+| `10-rutas-y-estado-global` | Router, contexto, estado compartido | En preparación |
+| `11-react-con-typescript` | Props tipadas, eventos, genéricos en componentes | En preparación |
+| `12-conectar-react-con-express` | Frontend y backend, CORS, datos compartidos | En preparación |
