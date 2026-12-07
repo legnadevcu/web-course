@@ -1,0 +1,16 @@
+{
+  "name": "web-course",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Curso web en español para entender, revisar y corregir el código que genera la IA: JavaScript, TypeScript, Node.js/Express y React.",
+  "license": "MIT",
+  "author": "Legna",
+  "type": "module",
+  "engines": {
+    "node": ">=26.14.0 <27"
+  },
+  "workspaces": [
+    "apps/web",
+    "exercises"
+  ]
+}

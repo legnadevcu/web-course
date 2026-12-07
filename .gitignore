@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Build y artefactos de Astro
+dist/
+.astro/
+.output/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Cobertura de pruebas y archivos temporales
+coverage/
+*.log
+*.tsbuildinfo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores (se versiona solo .vscode/settings.json y extensions.json)
+.idea/
+*.swp
